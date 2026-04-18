@@ -1,0 +1,19 @@
+# A2A (Agent-to-Agent) Protocol — Python Dependencies
+# Install with: pip install -r requirements.txt
+# Or with uv:   uv pip install -r requirements.txt
+
+# ── Core A2A SDK (version 0.3.x) ────────────────────────────────────────────
+# Includes the protocol types, client, and server building blocks.
+# The [http-server] extra pulls in FastAPI, Starlette, and uvicorn.
+a2a-sdk[http-server]>=0.2.0
+
+# ── HTTP / Async ─────────────────────────────────────────────────────────────
+httpx>=0.27.0          # Async HTTP client used by A2AClient
+uvicorn>=0.29.0        # ASGI server to run Starlette / FastAPI apps
+
+# ── LLM SDK (optional – used in examples 03 & 05) ───────────────────────────
+# Comment out if you don't have an Anthropic API key yet.
+anthropic>=0.25.0
+
+# ── Utilities ────────────────────────────────────────────────────────────────
+python-dotenv>=1.0.0   # Load ANTHROPIC_API_KEY from a .env file
